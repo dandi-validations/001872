@@ -1,0 +1,149 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-17 13:52:01,027 [    INFO] Validating 120 files
+2026-12-17 13:52:14,652 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:52:15,187 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:52:15,376 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:52:15,968 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:52:16,331 [    INFO] [1/120] sub-sample2-well014/sub-sample2-well014_ses-20260623T183945_ecephys.nwb: OK
+2026-12-17 13:52:16,554 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:52:16,691 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:52:16,719 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:52:16,864 [    INFO] [2/120] sub-sample-well002/sub-sample-well002_ses-20260622T233922_ecephys.nwb: OK
+2026-12-17 13:52:16,983 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:52:16,990 [    INFO] [3/120] sub-sample-well002/sub-sample-well002_ses-20260622T215252_ecephys.nwb: OK
+2026-12-17 13:52:17,473 [    INFO] [4/120] sub-sample-well002/sub-sample-well002_ses-20260622T195034_ecephys.nwb: OK
+2026-12-17 13:52:18,025 [    INFO] [5/120] sub-sample-well002/sub-sample-well002_ses-20260622T175109_ecephys.nwb: OK
+2026-12-17 13:52:18,116 [    INFO] [6/120] sub-sample-well000/sub-sample-well000_ses-20260622T215252_ecephys.nwb: OK
+2026-12-17 13:52:18,210 [    INFO] [7/120] sub-sample-well000/sub-sample-well000_ses-20260622T195034_ecephys.nwb: OK
+2026-12-17 13:52:18,585 [    INFO] [8/120] sub-sample-well000/sub-sample-well000_ses-20260622T175109_ecephys.nwb: OK
+2026-12-17 13:52:20,653 [    INFO] [9/120] sub-sample-well000/sub-sample-well000_ses-20260622T233922_ecephys.nwb: OK
+2026-12-17 13:52:22,103 [    INFO] [10/120] sub-sample-well001/sub-sample-well001_ses-20260622T215252_ecephys.nwb: OK
+2026-12-17 13:52:22,565 [    INFO] [11/120] sub-sample-well001/sub-sample-well001_ses-20260622T175109_ecephys.nwb: OK
+2026-12-17 13:52:22,878 [    INFO] [12/120] sub-sample-well001/sub-sample-well001_ses-20260622T195034_ecephys.nwb: OK
+2026-12-17 13:52:23,459 [    INFO] [13/120] sub-sample2-well001/sub-sample2-well001_ses-20260623T155950_ecephys.nwb: OK
+2026-12-17 13:52:23,487 [    INFO] [14/120] sub-sample-well001/sub-sample-well001_ses-20260622T233922_ecephys.nwb: OK
+2026-12-17 13:52:23,673 [    INFO] [15/120] sub-sample-well021/sub-sample-well021_ses-20260623T005311_ecephys.nwb: OK
+2026-12-17 13:52:23,952 [    INFO] [16/120] sub-sample-well021/sub-sample-well021_ses-20260622T212029_ecephys.nwb: OK
+2026-12-17 13:52:26,039 [    INFO] [17/120] sub-sample-well021/sub-sample-well021_ses-20260622T231116_ecephys.nwb: OK
+2026-12-17 13:52:27,737 [    INFO] [18/120] sub-sample-well021/sub-sample-well021_ses-20260622T191721_ecephys.nwb: OK
+2026-12-17 13:52:27,846 [    INFO] [19/120] sub-sample-well003/sub-sample-well003_ses-20260622T215252_ecephys.nwb: OK
+2026-12-17 13:52:28,276 [    INFO] [20/120] sub-sample-well003/sub-sample-well003_ses-20260622T195034_ecephys.nwb: OK
+2026-12-17 13:52:29,063 [    INFO] [21/120] sub-sample-well003/sub-sample-well003_ses-20260622T233922_ecephys.nwb: OK
+2026-12-17 13:52:29,184 [    INFO] [22/120] sub-sample-well003/sub-sample-well003_ses-20260622T175109_ecephys.nwb: OK
+2026-12-17 13:52:29,512 [    INFO] [23/120] sub-sample-well004/sub-sample-well004_ses-20260622T175109_ecephys.nwb: OK
+2026-12-17 13:52:29,725 [    INFO] [24/120] sub-sample-well004/sub-sample-well004_ses-20260622T233922_ecephys.nwb: OK
+2026-12-17 13:52:30,495 [    INFO] [25/120] sub-sample-well004/sub-sample-well004_ses-20260622T195034_ecephys.nwb: OK
+2026-12-17 13:52:33,261 [    INFO] [26/120] sub-sample2-well015/sub-sample2-well015_ses-20260623T183945_ecephys.nwb: OK
+2026-12-17 13:52:33,353 [    INFO] [27/120] sub-sample-well004/sub-sample-well004_ses-20260622T215252_ecephys.nwb: OK
+2026-12-17 13:52:33,572 [    INFO] [28/120] sub-sample2-well005/sub-sample2-well005_ses-20260623T155950_ecephys.nwb: OK
+2026-12-17 13:52:34,424 [    INFO] [29/120] sub-sample-well009/sub-sample-well009_ses-20260623T000326_ecephys.nwb: OK
+2026-12-17 13:52:34,772 [    INFO] [30/120] sub-sample-well009/sub-sample-well009_ses-20260622T182607_ecephys.nwb: OK
+2026-12-17 13:52:35,205 [    INFO] [31/120] sub-sample-well009/sub-sample-well009_ses-20260622T222259_ecephys.nwb: OK
+2026-12-17 13:52:35,288 [    INFO] [32/120] sub-sample-well009/sub-sample-well009_ses-20260622T202514_ecephys.nwb: OK
+2026-12-17 13:52:35,752 [    INFO] [33/120] sub-sample2-well020/sub-sample2-well020_ses-20260623T184330_ecephys.nwb: OK
+2026-12-17 13:52:38,616 [    INFO] [34/120] sub-sample2-well016/sub-sample2-well016_ses-20260623T183945_ecephys.nwb: OK
+2026-12-17 13:52:38,650 [    INFO] [35/120] sub-sample2-well002/sub-sample2-well002_ses-20260623T155950_ecephys.nwb: OK
+2026-12-17 13:52:39,257 [    INFO] [36/120] sub-sample2-well022/sub-sample2-well022_ses-20260623T184330_ecephys.nwb: OK
+2026-12-17 13:52:39,855 [    INFO] [37/120] sub-sample-well022/sub-sample-well022_ses-20260623T005311_ecephys.nwb: OK
+2026-12-17 13:52:40,159 [    INFO] [38/120] sub-sample-well022/sub-sample-well022_ses-20260622T212029_ecephys.nwb: OK
+2026-12-17 13:52:41,254 [    INFO] [39/120] sub-sample-well022/sub-sample-well022_ses-20260622T231116_ecephys.nwb: OK
+2026-12-17 13:52:41,513 [    INFO] [40/120] sub-sample-well022/sub-sample-well022_ses-20260622T191721_ecephys.nwb: OK
+2026-12-17 13:52:41,560 [    INFO] [41/120] sub-sample2-well009/sub-sample2-well009_ses-20260623T183144_ecephys.nwb: OK
+2026-12-17 13:52:43,804 [    INFO] [42/120] sub-sample2-well006/sub-sample2-well006_ses-20260623T183144_ecephys.nwb: OK
+2026-12-17 13:52:44,069 [    INFO] [43/120] sub-sample2-well011/sub-sample2-well011_ses-20260623T183144_ecephys.nwb: OK
+2026-12-17 13:52:44,251 [    INFO] [44/120] sub-sample2-well004/sub-sample2-well004_ses-20260623T155950_ecephys.nwb: OK
+2026-12-17 13:52:45,166 [    INFO] [45/120] sub-sample-well011/sub-sample-well011_ses-20260622T202514_ecephys.nwb: OK
+2026-12-17 13:52:45,511 [    INFO] [46/120] sub-sample-well011/sub-sample-well011_ses-20260623T000326_ecephys.nwb: OK
+2026-12-17 13:52:46,723 [    INFO] [47/120] sub-sample-well011/sub-sample-well011_ses-20260622T182607_ecephys.nwb: OK
+2026-12-17 13:52:47,569 [    INFO] [48/120] sub-sample-well014/sub-sample-well014_ses-20260622T185903_ecephys.nwb: OK
+2026-12-17 13:52:47,741 [    INFO] [49/120] sub-sample-well011/sub-sample-well011_ses-20260622T222259_ecephys.nwb: OK
+2026-12-17 13:52:49,245 [    INFO] [50/120] sub-sample-well014/sub-sample-well014_ses-20260623T003647_ecephys.nwb: OK
+2026-12-17 13:52:49,359 [    INFO] [51/120] sub-sample-well014/sub-sample-well014_ses-20260622T225444_ecephys.nwb: OK
+2026-12-17 13:52:49,731 [    INFO] [52/120] sub-sample-well014/sub-sample-well014_ses-20260622T210111_ecephys.nwb: OK
+2026-12-17 13:52:50,571 [    INFO] [53/120] sub-sample-well005/sub-sample-well005_ses-20260622T215252_ecephys.nwb: OK
+2026-12-17 13:52:51,146 [    INFO] [54/120] sub-sample-well005/sub-sample-well005_ses-20260622T195034_ecephys.nwb: OK
+2026-12-17 13:52:51,793 [    INFO] [55/120] sub-sample-well005/sub-sample-well005_ses-20260622T233922_ecephys.nwb: OK
+2026-12-17 13:52:52,947 [    INFO] [56/120] sub-sample-well005/sub-sample-well005_ses-20260622T175109_ecephys.nwb: OK
+2026-12-17 13:52:53,102 [    INFO] [57/120] sub-sample-well017/sub-sample-well017_ses-20260622T225444_ecephys.nwb: OK
+2026-12-17 13:52:54,088 [    INFO] [58/120] sub-sample-well017/sub-sample-well017_ses-20260622T185903_ecephys.nwb: OK
+2026-12-17 13:52:54,169 [    INFO] [59/120] sub-sample-well017/sub-sample-well017_ses-20260622T210111_ecephys.nwb: OK
+2026-12-17 13:52:54,579 [    INFO] [60/120] sub-sample-well017/sub-sample-well017_ses-20260623T003647_ecephys.nwb: OK
+2026-12-17 13:52:55,184 [    INFO] [61/120] sub-sample2-well012/sub-sample2-well012_ses-20260623T183945_ecephys.nwb: OK
+2026-12-17 13:52:56,891 [    INFO] [62/120] sub-sample-well018/sub-sample-well018_ses-20260623T005311_ecephys.nwb: OK
+2026-12-17 13:52:57,080 [    INFO] [63/120] sub-sample-well018/sub-sample-well018_ses-20260622T212029_ecephys.nwb: OK
+2026-12-17 13:52:58,088 [    INFO] [64/120] sub-sample-well018/sub-sample-well018_ses-20260622T231116_ecephys.nwb: OK
+2026-12-17 13:52:58,441 [    INFO] [65/120] sub-sample-well018/sub-sample-well018_ses-20260622T191721_ecephys.nwb: OK
+2026-12-17 13:52:59,433 [    INFO] [66/120] sub-sample-well012/sub-sample-well012_ses-20260622T210111_ecephys.nwb: OK
+2026-12-17 13:52:59,892 [    INFO] [67/120] sub-sample-well012/sub-sample-well012_ses-20260622T185903_ecephys.nwb: OK
+2026-12-17 13:52:59,940 [    INFO] [68/120] sub-sample-well012/sub-sample-well012_ses-20260622T225444_ecephys.nwb: OK
+2026-12-17 13:53:00,640 [    INFO] [69/120] sub-sample-well012/sub-sample-well012_ses-20260623T003647_ecephys.nwb: OK
+2026-12-17 13:53:02,257 [    INFO] [70/120] sub-sample-well020/sub-sample-well020_ses-20260623T005311_ecephys.nwb: OK
+2026-12-17 13:53:02,595 [    INFO] [71/120] sub-sample-well020/sub-sample-well020_ses-20260622T212029_ecephys.nwb: OK
+2026-12-17 13:53:03,536 [    INFO] [72/120] sub-sample-well020/sub-sample-well020_ses-20260622T231116_ecephys.nwb: OK
+2026-12-17 13:53:03,785 [    INFO] [73/120] sub-sample-well020/sub-sample-well020_ses-20260622T191721_ecephys.nwb: OK
+2026-12-17 13:53:04,629 [    INFO] [74/120] sub-sample-well010/sub-sample-well010_ses-20260623T000326_ecephys.nwb: OK
+2026-12-17 13:53:05,784 [    INFO] [75/120] sub-sample-well010/sub-sample-well010_ses-20260622T222259_ecephys.nwb: OK
+2026-12-17 13:53:06,212 [    INFO] [76/120] sub-sample-well010/sub-sample-well010_ses-20260622T202514_ecephys.nwb: OK
+2026-12-17 13:53:06,574 [    INFO] [77/120] sub-sample-well010/sub-sample-well010_ses-20260622T182607_ecephys.nwb: OK
+2026-12-17 13:53:07,306 [    INFO] [78/120] sub-sample-well015/sub-sample-well015_ses-20260622T210111_ecephys.nwb: OK
+2026-12-17 13:53:08,164 [    INFO] [79/120] sub-sample-well015/sub-sample-well015_ses-20260623T003647_ecephys.nwb: OK
+2026-12-17 13:53:08,742 [    INFO] [80/120] sub-sample-well015/sub-sample-well015_ses-20260622T225444_ecephys.nwb: OK
+2026-12-17 13:53:09,225 [    INFO] [81/120] sub-sample-well015/sub-sample-well015_ses-20260622T185903_ecephys.nwb: OK
+2026-12-17 13:53:09,817 [    INFO] [82/120] sub-sample2-well003/sub-sample2-well003_ses-20260623T155950_ecephys.nwb: OK
+2026-12-17 13:53:11,069 [    INFO] [83/120] sub-sample-well016/sub-sample-well016_ses-20260623T003647_ecephys.nwb: OK
+2026-12-17 13:53:11,726 [    INFO] [84/120] sub-sample-well016/sub-sample-well016_ses-20260622T210111_ecephys.nwb: OK
+2026-12-17 13:53:11,913 [    INFO] [85/120] sub-sample-well016/sub-sample-well016_ses-20260622T225444_ecephys.nwb: OK
+2026-12-17 13:53:12,333 [    INFO] [86/120] sub-sample-well016/sub-sample-well016_ses-20260622T185903_ecephys.nwb: OK
+2026-12-17 13:53:13,174 [    INFO] [87/120] sub-sample2-well021/sub-sample2-well021_ses-20260623T184330_ecephys.nwb: OK
+2026-12-17 13:53:13,940 [    INFO] [88/120] sub-sample2-well000/sub-sample2-well000_ses-20260623T155950_ecephys.nwb: OK
+2026-12-17 13:53:14,337 [    INFO] [89/120] sub-sample-well008/sub-sample-well008_ses-20260622T222259_ecephys.nwb: OK
+2026-12-17 13:53:14,907 [    INFO] [90/120] sub-sample-well008/sub-sample-well008_ses-20260622T202514_ecephys.nwb: OK
+2026-12-17 13:53:15,760 [    INFO] [91/120] sub-sample-well008/sub-sample-well008_ses-20260623T000326_ecephys.nwb: OK
+2026-12-17 13:53:16,869 [    INFO] [92/120] sub-sample-well013/sub-sample-well013_ses-20260622T225444_ecephys.nwb: OK
+2026-12-17 13:53:16,966 [    INFO] [93/120] sub-sample-well008/sub-sample-well008_ses-20260622T182607_ecephys.nwb: OK
+2026-12-17 13:53:17,665 [    INFO] [94/120] sub-sample-well013/sub-sample-well013_ses-20260623T003647_ecephys.nwb: OK
+2026-12-17 13:53:18,173 [    INFO] [95/120] sub-sample-well013/sub-sample-well013_ses-20260622T185903_ecephys.nwb: OK
+2026-12-17 13:53:18,844 [    INFO] [96/120] sub-sample-well013/sub-sample-well013_ses-20260622T210111_ecephys.nwb: OK
+2026-12-17 13:53:19,383 [    INFO] [97/120] sub-sample-well007/sub-sample-well007_ses-20260622T182607_ecephys.nwb: OK
+2026-12-17 13:53:20,128 [    INFO] [98/120] sub-sample-well007/sub-sample-well007_ses-20260623T000326_ecephys.nwb: OK
+2026-12-17 13:53:20,705 [    INFO] [99/120] sub-sample-well007/sub-sample-well007_ses-20260622T202514_ecephys.nwb: OK
+2026-12-17 13:53:21,821 [    INFO] [100/120] sub-sample-well007/sub-sample-well007_ses-20260622T222259_ecephys.nwb: OK
+2026-12-17 13:53:22,323 [    INFO] [101/120] sub-sample2-well008/sub-sample2-well008_ses-20260623T183144_ecephys.nwb: OK
+2026-12-17 13:53:22,632 [    INFO] [102/120] sub-sample2-well023/sub-sample2-well023_ses-20260623T184330_ecephys.nwb: OK
+2026-12-17 13:53:23,076 [    INFO] [103/120] sub-sample-well019/sub-sample-well019_ses-20260622T231116_ecephys.nwb: OK
+2026-12-17 13:53:24,532 [    INFO] [104/120] sub-sample-well019/sub-sample-well019_ses-20260622T191721_ecephys.nwb: OK
+2026-12-17 13:53:24,838 [    INFO] [105/120] sub-sample-well019/sub-sample-well019_ses-20260623T005311_ecephys.nwb: OK
+2026-12-17 13:53:25,416 [    INFO] [106/120] sub-sample-well019/sub-sample-well019_ses-20260622T212029_ecephys.nwb: OK
+2026-12-17 13:53:25,445 [    INFO] [107/120] sub-sample-well023/sub-sample-well023_ses-20260623T005311_ecephys.nwb: OK
+2026-12-17 13:53:26,801 [    INFO] [108/120] sub-sample-well023/sub-sample-well023_ses-20260622T231116_ecephys.nwb: OK
+2026-12-17 13:53:27,409 [    INFO] [109/120] sub-sample-well023/sub-sample-well023_ses-20260622T191721_ecephys.nwb: OK
+2026-12-17 13:53:27,969 [    INFO] [110/120] sub-sample-well023/sub-sample-well023_ses-20260622T212029_ecephys.nwb: OK
+2026-12-17 13:53:28,062 [    INFO] [111/120] sub-sample-well006/sub-sample-well006_ses-20260623T000326_ecephys.nwb: OK
+2026-12-17 13:53:29,614 [    INFO] [112/120] sub-sample-well006/sub-sample-well006_ses-20260622T182607_ecephys.nwb: OK
+2026-12-17 13:53:30,197 [    INFO] [113/120] sub-sample-well006/sub-sample-well006_ses-20260622T222259_ecephys.nwb: OK
+2026-12-17 13:53:30,428 [    INFO] [114/120] sub-sample-well006/sub-sample-well006_ses-20260622T202514_ecephys.nwb: OK
+2026-12-17 13:53:30,562 [    INFO] [115/120] sub-sample2-well017/sub-sample2-well017_ses-20260623T183945_ecephys.nwb: OK
+2026-12-17 13:53:31,362 [    INFO] [116/120] sub-sample2-well019/sub-sample2-well019_ses-20260623T184330_ecephys.nwb: OK
+2026-12-17 13:53:31,658 [    INFO] [117/120] sub-sample2-well018/sub-sample2-well018_ses-20260623T184330_ecephys.nwb: OK
+2026-12-17 13:53:32,444 [    INFO] [118/120] sub-sample2-well010/sub-sample2-well010_ses-20260623T183144_ecephys.nwb: OK
+2026-12-17 13:53:32,913 [    INFO] [119/120] sub-sample2-well007/sub-sample2-well007_ses-20260623T183144_ecephys.nwb: OK
+2026-12-17 13:53:33,871 [    INFO] [120/120] sub-sample2-well013/sub-sample2-well013_ses-20260623T183945_ecephys.nwb: OK
+2026-12-17 13:53:35,361 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 120
+By severity:
+  INFO: 120
+By validator:
+  dandi: 120
+By standard:
+  DANDI-LAYOUT: 120
+2026-12-17 13:53:35,362 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.51.58Z-4025.log
+2026-12-17 13:53:36,133 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.53.36Z-31412.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
